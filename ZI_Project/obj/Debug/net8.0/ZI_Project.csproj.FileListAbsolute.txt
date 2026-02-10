@@ -1,0 +1,14 @@
+D:\ZI_Project\ZI_Project\bin\Debug\net8.0\ZI_Project.exe
+D:\ZI_Project\ZI_Project\bin\Debug\net8.0\ZI_Project.deps.json
+D:\ZI_Project\ZI_Project\bin\Debug\net8.0\ZI_Project.runtimeconfig.json
+D:\ZI_Project\ZI_Project\bin\Debug\net8.0\ZI_Project.dll
+D:\ZI_Project\ZI_Project\bin\Debug\net8.0\ZI_Project.pdb
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.AssemblyInfoInputs.cache
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.AssemblyInfo.cs
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.csproj.CoreCompileInputs.cache
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.dll
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\refint\ZI_Project.dll
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.pdb
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ZI_Project.genruntimeconfig.cache
+D:\ZI_Project\ZI_Project\obj\Debug\net8.0\ref\ZI_Project.dll

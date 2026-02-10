@@ -1,0 +1,11 @@
+D:\ZI_Project\ZI_Project\ZIShared\bin\Debug\net8.0\ZIShared.deps.json
+D:\ZI_Project\ZI_Project\ZIShared\bin\Debug\net8.0\ZIShared.dll
+D:\ZI_Project\ZI_Project\ZIShared\bin\Debug\net8.0\ZIShared.pdb
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.GeneratedMSBuildEditorConfig.editorconfig
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.AssemblyInfoInputs.cache
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.AssemblyInfo.cs
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.csproj.CoreCompileInputs.cache
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.dll
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\refint\ZIShared.dll
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ZIShared.pdb
+D:\ZI_Project\ZI_Project\ZIShared\obj\Debug\net8.0\ref\ZIShared.dll
